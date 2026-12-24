@@ -55,8 +55,7 @@ I'm a **Flutter Developer** and a final-year **Computers and Information** stude
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mark-gamal-a46352355/) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@flutter_basha)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mark-gamal-a46352355/) 
 ---
 
 ![Profile views](https://komarev.com/ghpvc/?username=MarkGmal&label=Profile%20views)
