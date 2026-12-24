@@ -1,6 +1,11 @@
 # 💫 About Me:
-Flutter Developer focused on building clean, responsive, and user-friendly mobile applications.
+## Hi there 👋
 
+I'm a **Flutter Developer** focused on building clean, responsive, and user-friendly mobile applications.
+
+🎓 **Certifications**
+- Flutter Development Certificate, Route Academy
+- Information Technology Institute (ITI) Certificate
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mark-gamal-a46352355/) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@flutter_basha) 
